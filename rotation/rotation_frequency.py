@@ -65,13 +65,13 @@ for Lx in Lx_values:
     inv_periods.append(inv_T)
 
 # ============================================
-# ВЫВОД: сначала все Lx, потом все T
+# ВЫВОД: сначала все Lx, потом все частоты 1/T
 # ============================================
 
 print("Lx:")
 for Lx in Lx_values:
     print(f"{Lx:.5f},")
 
-print("\nPeriods:")
+print("\nFrequencies (Hz):")
 for T in inv_periods:
     print(f"{T:.5f},")
